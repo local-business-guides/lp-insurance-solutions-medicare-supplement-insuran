@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://local-business-guides.github.io/lp-insurance-solutions-medicare-supplement-insuran/sitemap.xml
